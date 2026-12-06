@@ -162,7 +162,7 @@
 ||*.threemanshop.com^$important
 
 ! --- START OF AUTOMATED FEED ---
-! Ultimo aggiornamento automatico: 2026-12-06 15:10:30
+! Ultimo aggiornamento automatico: 2026-12-06 23:52:54
 ||*.0x9bc-djc-3plm-6ayiu-05122026-hh.pages.dev^$important
 ||*.121ae2.rialona.at^$important
 ||*.2060thenewton.hostel.town^$important
