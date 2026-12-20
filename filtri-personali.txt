@@ -162,7 +162,7 @@
 ||*.threemanshop.com^$important
 
 ! --- START OF AUTOMATED FEED ---
-! Ultimo aggiornamento automatico: 2026-12-20 03:32:11
+! Ultimo aggiornamento automatico: 2026-12-20 11:35:33
 ||*.2022eyye.netlify.app^$important
 ||*.2023-charter-communications-all-rights-reserved-106131.square.site^$important
 ||*.3746566444.weebly.com^$important
