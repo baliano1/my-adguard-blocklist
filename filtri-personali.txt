@@ -162,7 +162,7 @@
 ||*.threemanshop.com^$important
 
 ! --- START OF AUTOMATED FEED ---
-! Ultimo aggiornamento automatico: 2026-12-21 14:08:37
+! Ultimo aggiornamento automatico: 2026-12-21 22:21:06
 ||*.0329519459-msrggoz-ddniikrh-pi30s8z.pages.dev^$important
 ||*.03914021-bmu38rp-f017gmj-ojicsprrgr.pages.dev^$important
 ||*.04uf6r0k7t-fv6wu16z1-uzm3si07k3-xttfrwlqbq.pages.dev^$important
