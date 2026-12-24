@@ -162,7 +162,7 @@
 ||*.threemanshop.com^$important
 
 ! --- START OF AUTOMATED FEED ---
-! Ultimo aggiornamento automatico: 2026-12-24 01:07:34
+! Ultimo aggiornamento automatico: 2026-12-24 09:47:43
 ||*.1-site.on.deploybase.dev^$important
 ||*.104-207-90-22.sslip.io^$important
 ||*.104-207-93-125.sslip.io^$important
