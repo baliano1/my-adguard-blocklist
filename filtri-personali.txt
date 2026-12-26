@@ -162,7 +162,7 @@
 ||*.threemanshop.com^$important
 
 ! --- START OF AUTOMATED FEED ---
-! Ultimo aggiornamento automatico: 2026-12-26 00:51:25
+! Ultimo aggiornamento automatico: 2026-12-26 09:23:23
 ||*.029365amyl.com^$important
 ||*.23761dsboards-62121sttingsdvice.74-163-88-173.cpanel.site^$important
 ||*.3629etemw351kid9a3ax.s3.amazonaws.com^$important
