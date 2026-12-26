@@ -162,7 +162,7 @@
 ||*.threemanshop.com^$important
 
 ! --- START OF AUTOMATED FEED ---
-! Ultimo aggiornamento automatico: 2026-12-26 17:16:32
+! Ultimo aggiornamento automatico: 2026-12-26 21:20:52
 ||*.121ae4.rialona.at^$important
 ||*.172-105-3-204.ip.linodeusercontent.com^$important
 ||*.17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev^$important
