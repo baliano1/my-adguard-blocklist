@@ -162,7 +162,7 @@
 ||*.threemanshop.com^$important
 
 ! --- START OF AUTOMATED FEED ---
-! Ultimo aggiornamento automatico: 2026-12-29 14:29:31
+! Ultimo aggiornamento automatico: 2026-12-29 21:42:43
 ||*.121ae2.rialona.at^$important
 ||*.9txl1-ie0-2m2zg-kyh-s4nvk0.pages.dev^$important
 ||*._wildcard_.eventra.vu^$important
