@@ -162,7 +162,7 @@
 ||*.threemanshop.com^$important
 
 ! --- START OF AUTOMATED FEED ---
-! Ultimo aggiornamento automatico: 2026-12-30 13:37:48
+! Ultimo aggiornamento automatico: 2026-12-30 21:01:09
 ||*.4poe1-iyo-b4az-01vqg-13122026-aa.pages.dev^$important
 ||*.ai.stagging-server786.com^$important
 ||*.altimiembro.cfd^$important
