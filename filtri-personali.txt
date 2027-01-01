@@ -162,7 +162,7 @@
 ||*.threemanshop.com^$important
 
 ! --- START OF AUTOMATED FEED ---
-! Ultimo aggiornamento automatico: 2027-01-01 14:27:33
+! Ultimo aggiornamento automatico: 2027-01-01 21:33:30
 ||*.1009.198651.xyz^$important
 ||*.258.binance-bn.cn^$important
 ||*.365.binance-bn.cn^$important
